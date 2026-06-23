@@ -1,0 +1,7 @@
+11.111.111-1;Juan Perez;ABCD-12;Camion
+
+22.222.222-2;Maria Soto;XYZA-34;Furgon
+
+33.333.333-3;Luis Rivas;JKLM-56;Camion
+
+44.444.444-4;Diego Ulloa;KLMP-30;Bus
